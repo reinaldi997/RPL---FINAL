@@ -16,7 +16,7 @@ USE campus_cleancare;
 
 CREATE TABLE users (
     id_user INT AUTO_INCREMENT PRIMARY KEY,
-    nama VARCHAR(50) NOT NULL,
+    nama VARCHAR(100) NOT NULL,
     email VARCHAR(100) NOT NULL UNIQUE,
     nim VARCHAR(30) UNIQUE,
     password VARCHAR(255) NOT NULL,
